@@ -5,3 +5,4 @@ Welcome to the SynopsisScienceProject wiki!
 * [See the Light by Making a Cell Phone Spectrophotometer] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Chem_p100.shtml)
 * [Making It Real: Incorporating Physics in Video Games] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Games_p031.shtml)
 * [Stealthy Shapes: How to Make an Aircraft Invisible to Radar] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Phys_p075.shtml#background)
+* [BLASTing Flu Viruses] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Genom_p003.shtml)
