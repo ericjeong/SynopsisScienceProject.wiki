@@ -7,6 +7,7 @@ Welcome to the SynopsisScienceProject wiki!
 * [BLASTing Flu Viruses] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Genom_p003.shtml)
 * [Minds of Their Own: A Chemical Reaction that Changes, then Changes Back!] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Chem_p097.shtml)
 * [Biodiesels: Converting Oil into Clean Fuel] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Energy_p032.shtml)
+* [Use the Microbial Fuel Cell to Create Electricity from Waste] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Energy_p026.shtml)
 
 # Deleted Topics (Not advanced)
 * [How Much DNA Can You Pack into a Cell?] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Genom_p013.shtml)
