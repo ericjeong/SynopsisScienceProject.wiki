@@ -2,7 +2,6 @@ Welcome to the SynopsisScienceProject wiki!
 
 # Topics
 * [See the Light by Making a Cell Phone Spectrophotometer] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Chem_p100.shtml)
-* [Making It Real: Incorporating Physics in Video Games] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Games_p031.shtml)
 * [Stealthy Shapes: How to Make an Aircraft Invisible to Radar] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Phys_p075.shtml#background)
 * [BLASTing Flu Viruses] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Genom_p003.shtml)
 * [Minds of Their Own: A Chemical Reaction that Changes, then Changes Back!] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Chem_p097.shtml)
@@ -11,3 +10,4 @@ Welcome to the SynopsisScienceProject wiki!
 
 # Deleted Topics (Not advanced)
 * [How Much DNA Can You Pack into a Cell?] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Genom_p013.shtml)
+* [Making It Real: Incorporating Physics in Video Games] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Games_p031.shtml)
