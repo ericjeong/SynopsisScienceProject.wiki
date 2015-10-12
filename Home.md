@@ -2,10 +2,10 @@ Welcome to the Eric's ScienceProject Wiki!
 
 # Websites
 * NCBI (National Center for Biotechnology Information): http://www.ncbi.nlm.nih.gov/
+* John Kimball's Biology Pages: http://home.comcast.net/~john.kimball1/BiologyPages/index.html
 
 # Lectures
 * **Stanford CS262 Computational Biography**: http://web.stanford.edu/class/cs262/cgi-bin/index.php
-  * John Kimball's Biology Pages: http://home.comcast.net/~john.kimball1/BiologyPages/index.html
 * **MIT Computational Biology**: http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-047-computational-biology-genomes-networks-evolution-fall-2008/lecture-notes/
 
 # MISC:
