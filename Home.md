@@ -1,4 +1,4 @@
-Welcome to the SynopsisScienceProject wiki!
+Welcome to the Eric's ScienceProject Wiki!
 
 # Google Drive
 * https://drive.google.com/drive/u/0/folders/0B_HqDvJpJnQTTEtpNE9RbWpDdXc
