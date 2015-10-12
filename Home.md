@@ -5,6 +5,7 @@ Welcome to the SynopsisScienceProject wiki!
 
 # Basics
 * Stanford CS262: Computational Biography: http://web.stanford.edu/class/cs262/cgi-bin/index.php
+** John Kimball's Biology Pages: http://home.comcast.net/~john.kimball1/BiologyPages/index.html
 
 # Topics
 * [BLASTing Flu Viruses] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Genom_p003.shtml)
