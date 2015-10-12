@@ -10,7 +10,7 @@ Welcome to the Eric's ScienceProject Wiki!
 
 # DNA and Molecular Computation
 * **Caltech**: http://centrosome.caltech.edu/~winfree/
-  * DNA Group: http://dna.caltech.edu
+  * DNA and Natural Computation Group: http://dna.caltech.edu/DNAhome.html
 
 
 # MISC:
