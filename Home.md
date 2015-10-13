@@ -18,8 +18,8 @@
 
 
 ## MISC
-* https://drive.google.com/drive/u/0/folders/0B_HqDvJpJnQTTEtpNE9RbWpDdXc
-
+* Google Drive: https://drive.google.com/drive/u/0/folders/0B_HqDvJpJnQTTEtpNE9RbWpDdXc
+* Scientific American Article: [DNA Drugs Come of Age](https://www.mcdb.ucla.edu/Research/Goldberg/HC70A_W12/pdf/DNADrugsComeOfAge.pdf)
 
 ***
 
