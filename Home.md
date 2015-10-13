@@ -19,8 +19,12 @@ Welcome to the Eric's ScienceProject Wiki!
 * [MIT Computational Biology](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-047-computational-biology-genomes-networks-evolution-fall-2008/)
 
 
-## MISC:
+## MISC
 * https://drive.google.com/drive/u/0/folders/0B_HqDvJpJnQTTEtpNE9RbWpDdXc
+
+
+***
+
 
 ## Research Topics
 ### Potential Topics
