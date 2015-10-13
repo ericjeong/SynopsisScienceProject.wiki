@@ -1,5 +1,3 @@
-Welcome to the Eric's ScienceProject Wiki!
-
 ## Science Fair sites
 * **Synopsys Science Fair**
   * Project categories: https://science-fair.org/rules-and-registration/project-categories/
