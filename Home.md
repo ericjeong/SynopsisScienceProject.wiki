@@ -25,7 +25,7 @@
 
 ## MISC
 * Scientific American Article: [DNA Drugs Come of Age](https://www.mcdb.ucla.edu/Research/Goldberg/HC70A_W12/pdf/DNADrugsComeOfAge.pdf)
-
+* [How DNA Computers Work](http://computer.howstuffworks.com/dna-computer.htm)
 ***
 
 ## Research Topics
