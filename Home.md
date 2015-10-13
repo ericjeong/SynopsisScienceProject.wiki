@@ -5,6 +5,7 @@
 * Biotechnology Websites
   * [NCBI (National Center for Biotechnology Information)](http://www.ncbi.nlm.nih.gov/)
   * [John Kimball's Biology Pages](http://home.comcast.net/~john.kimball1/BiologyPages/index.html)
+  * [Molecular Programming](http://molecular-programming.org/)
 
 ## Biological Computation Research Groups
 * [Caltech DNA and Natural Computation Group](http://dna.caltech.edu/DNAhome.html)
