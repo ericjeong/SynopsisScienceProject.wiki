@@ -1,28 +1,29 @@
 Welcome to the Eric's ScienceProject Wiki!
 
-# ScienceFair sites
+## Science Fair sites
 * **Synopsys Science Fair**
   * Project categories: https://science-fair.org/rules-and-registration/project-categories/
 
-# Websites on Biotechnology
+## Biotechnology Websites
 * NCBI (National Center for Biotechnology Information): http://www.ncbi.nlm.nih.gov/
 * John Kimball's Biology Pages: http://home.comcast.net/~john.kimball1/BiologyPages/index.html
 
-# Biological Computation Research Groups
+## Biological Computation Research Groups
 * **Caltech**: http://centrosome.caltech.edu/~winfree/
   * DNA and Natural Computation Group: http://dna.caltech.edu/DNAhome.html
   * Winfree Lab: http://centrosome.caltech.edu/~winfree/
 * **Microsoft Research: Programming DNA Circuits**: http://research.microsoft.com/en-us/projects/dna/
 
-# Lectures
+## Lectures
 * [Stanford CS262 Computational Biology](http://web.stanford.edu/class/cs262/cgi-bin/index.php)
 * [MIT Computational Biology](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-047-computational-biology-genomes-networks-evolution-fall-2008/)
 
 
-# MISC:
+## MISC:
 * https://drive.google.com/drive/u/0/folders/0B_HqDvJpJnQTTEtpNE9RbWpDdXc
 
-# Topics
+## Research Topics
+### Potential Topics
 * [BLASTing Flu Viruses] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Genom_p003.shtml)
   * [[BLAST notes]]
   * MERS-CoV: [[http://www.cdc.gov/coronavirus/mers/faq.html]]
@@ -30,8 +31,7 @@ Welcome to the Eric's ScienceProject Wiki!
 * [Biodiesels: Converting Oil into Clean Fuel] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Energy_p032.shtml)
 * [Use the Microbial Fuel Cell to Create Electricity from Waste] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Energy_p026.shtml)
 
-
-# Deleted Topics (Not advanced)
+### Deleted Topics (Not advanced)
 * [How Much DNA Can You Pack into a Cell?] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Genom_p013.shtml)
 * [Making It Real: Incorporating Physics in Video Games] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Games_p031.shtml)
 * [Stealthy Shapes: How to Make an Aircraft Invisible to Radar] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Phys_p075.shtml#background)
