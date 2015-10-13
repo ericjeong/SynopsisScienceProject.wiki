@@ -31,6 +31,7 @@
 * Wikipedia: [Directionality](https://en.wikipedia.org/wiki/Directionality_%28molecular_biology%29)
 
 ## MISC
+* [Adelman: Molecular Computation of Solutions to Combinatorial Problems](https://www.usc.edu/dept/molecular-science/papers/adleman-science.pdf)
 * Nature: [DNA computing: Molecules reach consensus](http://www.nature.com/nnano/journal/v8/n10/full/nnano.2013.202.html) ([pdf](http://www.dna.caltech.edu/Papers/two-domain-CRN-to-DNA-2013-news-views.pdf))
 * Scientific American Article: [DNA Drugs Come of Age](https://www.mcdb.ucla.edu/Research/Goldberg/HC70A_W12/pdf/DNADrugsComeOfAge.pdf)
 * [How DNA Computers Work](http://computer.howstuffworks.com/dna-computer.htm)
