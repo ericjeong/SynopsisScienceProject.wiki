@@ -1,3 +1,7 @@
+![DNA](https://upload.wikimedia.org/wikipedia/commons/3/37/Difference_DNA_RNA-EN.svg)
+
+***
+
 ## Websites
 * Science Fairs
   * **Synopsys Science Fair**
@@ -44,6 +48,3 @@
 * [Stealthy Shapes: How to Make an Aircraft Invisible to Radar] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Phys_p075.shtml#background)
 * [See the Light by Making a Cell Phone Spectrophotometer] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Chem_p100.shtml)
 * [Protein Structure and Function] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/BioChem_p021.shtml#summary)
-
-***
-![DNA](https://upload.wikimedia.org/wikipedia/commons/3/37/Difference_DNA_RNA-EN.svg)
