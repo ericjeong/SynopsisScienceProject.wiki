@@ -22,8 +22,9 @@
   * [Andrew Phillips](http://research.microsoft.com/en-us/people/aphillip/)
 
 ## Lectures
-* [Stanford CS262 Computational Biology](http://web.stanford.edu/class/cs262/cgi-bin/index.php)
-* [MIT Computational Biology](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-047-computational-biology-genomes-networks-evolution-fall-2008/)
+* [UCSD: Bioinformatics Algorithms](http://bix.ucsd.edu/bioalgorithms/) -- Nice slides
+* [Stanford: Computational Biology](http://web.stanford.edu/class/cs262/cgi-bin/index.php)
+* [MIT: Computational Biology](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-047-computational-biology-genomes-networks-evolution-fall-2008/)
 
 ## Molecular Biology
 * Wikipedia: [DNA Double Helix](https://en.wikipedia.org/wiki/Nucleic_acid_double_helix)
