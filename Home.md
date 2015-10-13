@@ -16,7 +16,7 @@
 * [MIT Computational Biology](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-047-computational-biology-genomes-networks-evolution-fall-2008/)
 
 ## Molecular Biology
-* [Directionality](https://en.wikipedia.org/wiki/Directionality_%28molecular_biology%29)
+* Wikipedia: [Directionality](https://en.wikipedia.org/wiki/Directionality_%28molecular_biology%29)
 
 ## MISC
 * Scientific American Article: [DNA Drugs Come of Age](https://www.mcdb.ucla.edu/Research/Goldberg/HC70A_W12/pdf/DNADrugsComeOfAge.pdf)
