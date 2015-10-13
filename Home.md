@@ -46,4 +46,4 @@
 * [Protein Structure and Function] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/BioChem_p021.shtml#summary)
 
 ***
-![](https://upload.wikimedia.org/wikipedia/commons/3/37/Difference_DNA_RNA-EN.svg)
+![DNA](https://upload.wikimedia.org/wikipedia/commons/3/37/Difference_DNA_RNA-EN.svg)
