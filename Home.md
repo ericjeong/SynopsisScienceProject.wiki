@@ -1,5 +1,9 @@
 Welcome to the Eric's ScienceProject Wiki!
 
+# ScienceFair sites
+* **Synopsys Science Fair**
+  * Project categories: https://science-fair.org/rules-and-registration/project-categories/
+
 # Websites
 * NCBI (National Center for Biotechnology Information): http://www.ncbi.nlm.nih.gov/
 * John Kimball's Biology Pages: http://home.comcast.net/~john.kimball1/BiologyPages/index.html
