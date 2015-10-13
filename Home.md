@@ -18,6 +18,8 @@
   * [D. Zhang's PhD Thesis: Dynamic DNA Strand Displacement Circuits](http://www.dna.caltech.edu/Papers/david-yu-zhang-thesis.pdf)
 * [Microsoft Research: Programming DNA Circuits](http://research.microsoft.com/en-us/projects/dna/)
   * [A. Phillips and L. Cardelli: Programming Language for Composable DNA Circuits](http://lucacardelli.name/Papers/A%20Programming%20Language%20for%20Composable%20DNA%20Circuits.pdf)
+  * [Luca Cardelli](http://lucacardelli.name)
+  * [Andrew Phillips](http://research.microsoft.com/en-us/people/aphillip/)
 
 ## Lectures
 * [Stanford CS262 Computational Biology](http://web.stanford.edu/class/cs262/cgi-bin/index.php)
