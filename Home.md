@@ -11,6 +11,7 @@ Welcome to the Eric's ScienceProject Wiki!
 # DNA and Molecular Computation
 * **Caltech**: http://centrosome.caltech.edu/~winfree/
   * DNA and Natural Computation Group: http://dna.caltech.edu/DNAhome.html
+* **Microsoft Research: Programming DNA Circuits**: http://research.microsoft.com/en-us/projects/dna/
 
 
 # MISC:
