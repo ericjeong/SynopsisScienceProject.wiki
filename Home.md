@@ -1,16 +1,15 @@
 ## Websites
 * Science Fairs
   * **Synopsys Science Fair**
-    * Project categories: https://science-fair.org/rules-and-registration/project-categories/
+    * [Project categories](https://science-fair.org/rules-and-registration/project-categories/)
 * Biotechnology Websites
-  * NCBI (National Center for Biotechnology Information): http://www.ncbi.nlm.nih.gov/
-  * John Kimball's Biology Pages: http://home.comcast.net/~john.kimball1/BiologyPages/index.html
+  * [NCBI (National Center for Biotechnology Information)](http://www.ncbi.nlm.nih.gov/)
+  * [John Kimball's Biology Pages](http://home.comcast.net/~john.kimball1/BiologyPages/index.html)
 
 ## Biological Computation Research Groups
-* **Caltech**: http://centrosome.caltech.edu/~winfree/
-  * DNA and Natural Computation Group: http://dna.caltech.edu/DNAhome.html
-  * Winfree Lab: http://centrosome.caltech.edu/~winfree/
-* **Microsoft Research: Programming DNA Circuits**: http://research.microsoft.com/en-us/projects/dna/
+* [Caltech DNA and Natural Computation Group](http://dna.caltech.edu/DNAhome.html)
+  * [Winfree Lab](http://centrosome.caltech.edu/~winfree/)
+* [Microsoft Research: Programming DNA Circuits](http://research.microsoft.com/en-us/projects/dna/)
 
 ## Lectures
 * [Stanford CS262 Computational Biology](http://web.stanford.edu/class/cs262/cgi-bin/index.php)
@@ -20,7 +19,6 @@
 * [Directionality](https://en.wikipedia.org/wiki/Directionality_%28molecular_biology%29)
 
 ## MISC
-* Google Drive: https://drive.google.com/drive/u/0/folders/0B_HqDvJpJnQTTEtpNE9RbWpDdXc
 * Scientific American Article: [DNA Drugs Come of Age](https://www.mcdb.ucla.edu/Research/Goldberg/HC70A_W12/pdf/DNADrugsComeOfAge.pdf)
 
 ***
