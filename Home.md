@@ -8,15 +8,15 @@ Welcome to the Eric's ScienceProject Wiki!
 * NCBI (National Center for Biotechnology Information): http://www.ncbi.nlm.nih.gov/
 * John Kimball's Biology Pages: http://home.comcast.net/~john.kimball1/BiologyPages/index.html
 
-# Lectures
-* **Stanford CS262 Computational Biography**: http://web.stanford.edu/class/cs262/cgi-bin/index.php
-* **MIT Computational Biology**: [website http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-047-computational-biology-genomes-networks-evolution-fall-2008/]
-
-# DNA and Molecular Computation
+# Biological Computation Research Groups
 * **Caltech**: http://centrosome.caltech.edu/~winfree/
   * DNA and Natural Computation Group: http://dna.caltech.edu/DNAhome.html
   * Winfree Lab: http://centrosome.caltech.edu/~winfree/
 * **Microsoft Research: Programming DNA Circuits**: http://research.microsoft.com/en-us/projects/dna/
+
+# Lectures
+* [Stanford CS262 Computational Biology](http://web.stanford.edu/class/cs262/cgi-bin/index.php)
+* [MIT Computational Biology](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-047-computational-biology-genomes-networks-evolution-fall-2008/)
 
 
 # MISC:
