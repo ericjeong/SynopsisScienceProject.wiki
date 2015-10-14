@@ -21,7 +21,9 @@
   * [Stanford STARS](http://www.stanfordstars.org/)
   * [Princeton Research Opportunities](https://www.princeton.edu/research/students/research-opportunities/)
 
-## Biological Computation Research Groups
+## Biological Engineering/Computation Research Groups
+* MIT Synthetic Biology
+  * [Collins Lab](http://collinslab.mit.edu/)
 * [Caltech DNA and Natural Computation Group](http://dna.caltech.edu/DNAhome.html)
   * [Winfree Lab](http://centrosome.caltech.edu/~winfree/)
   * [D. Zhang's PhD Thesis: Dynamic DNA Strand Displacement Circuits](http://www.dna.caltech.edu/Papers/david-yu-zhang-thesis.pdf)
