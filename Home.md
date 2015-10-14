@@ -12,6 +12,7 @@
   * [Molecular Programming](http://molecular-programming.org/)
   * [DIMACS: DNA Computing and Molecular Programming](http://www.dna-computing.org/index.html)
 * **Research Programs for High School Students**
+  * [Harvard Summer Internship](http://www.hsph.harvard.edu/diversity/summer-internship-opportunities/)
   * [Stanford STARS](http://www.stanfordstars.org/)
   * [Princeton Research Opportunities](https://www.princeton.edu/research/students/research-opportunities/)
 
