@@ -37,6 +37,7 @@
 * [UCSD: Bioinformatics Algorithms](http://bix.ucsd.edu/bioalgorithms/) -- Nice slides
 * [Stanford: Computational Biology](http://web.stanford.edu/class/cs262/cgi-bin/index.php)
 * [MIT: Computational Biology](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-047-computational-biology-genomes-networks-evolution-fall-2008/)
+* [Edinburgh: Natural Computing](http://www.inf.ed.ac.uk/teaching/courses/nat/)
 
 ## Molecular Biology
 * Wikipedia: [DNA Double Helix](https://en.wikipedia.org/wiki/Nucleic_acid_double_helix)
