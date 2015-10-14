@@ -11,6 +11,10 @@
   * [John Kimball's Biology Pages](http://home.comcast.net/~john.kimball1/BiologyPages/index.html)
   * [Molecular Programming](http://molecular-programming.org/)
   * [DIMACS: DNA Computing and Molecular Programming](http://www.dna-computing.org/index.html)
+  * **Tools**
+    * [NUPACK](http://www.nupack.org/)
+    * [BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi_
+
 * **Research Programs for High School Students**
   * [Harvard Summer Internship](http://www.hsph.harvard.edu/diversity/summer-internship-opportunities/)
   * [Stanford STARS](http://www.stanfordstars.org/)
