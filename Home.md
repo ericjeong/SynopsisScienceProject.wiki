@@ -13,7 +13,7 @@
   * [DIMACS: DNA Computing and Molecular Programming](http://www.dna-computing.org/index.html)
   * **Tools**
     * [NUPACK](http://www.nupack.org/)
-    * [BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi_
+    * [BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi)
 
 * **Research Programs for High School Students**
   * [Harvard Summer Internship](http://www.hsph.harvard.edu/diversity/summer-internship-opportunities/)
