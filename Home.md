@@ -4,7 +4,7 @@
 
 ## Websites
 * Science Fairs
-  * **Synopsys Science Fair**
+  * [**Synopsys Science Fair**](http://science-fair.org/)
     * [Project categories](https://science-fair.org/rules-and-registration/project-categories/)
 * Biotechnology Websites
   * [NCBI (National Center for Biotechnology Information)](http://www.ncbi.nlm.nih.gov/)
