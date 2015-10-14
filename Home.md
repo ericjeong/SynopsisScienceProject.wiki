@@ -22,6 +22,7 @@
   * [Princeton Research Opportunities](https://www.princeton.edu/research/students/research-opportunities/)
 
 ## Biological Engineering/Computation Research Groups
+* [Harvard Molecular Systems Lab](http://yin.hms.harvard.edu/)
 * MIT Synthetic Biology
   * [Collins Lab](http://collinslab.mit.edu/)
 * [Caltech DNA and Natural Computation Group](http://dna.caltech.edu/DNAhome.html)
