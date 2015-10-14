@@ -34,6 +34,7 @@
 * Wikipedia: [DNA Double Helix](https://en.wikipedia.org/wiki/Nucleic_acid_double_helix)
 * Wikipedia: [Nucleic Acid](https://en.wikipedia.org/wiki/Nucleic_acid)
 * Wikipedia: [Directionality](https://en.wikipedia.org/wiki/Directionality_%28molecular_biology%29)
+* Wikipedia: [Ribosome](https://en.wikipedia.org/wiki/Ribosome)
 
 ## MISC
 * [Adelman: Molecular Computation of Solutions to Combinatorial Problems](https://www.usc.edu/dept/molecular-science/papers/adleman-science.pdf)
