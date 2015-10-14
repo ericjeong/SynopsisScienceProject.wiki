@@ -48,6 +48,10 @@
 
 ## MISC
 * [Adelman: Molecular Computation of Solutions to Combinatorial Problems](https://www.usc.edu/dept/molecular-science/papers/adleman-science.pdf)
+  * [Adelman's article](https://www.usc.edu/dept/molecular-science/papers/fp-sciam98.pdf)
+  * [UCalgary slide](http://pages.cpsc.ucalgary.ca/~jacob/Courses/Winter2003/CPSC601-73/Slides/05-DNA-Computing-Apps.pdf)
+  * [Edinburgh natural computing slides](http://www.inf.ed.ac.uk/teaching/courses/nat/slides/nat15.pdf)
+  * [Edinburgh molecular computing slides](http://www.inf.ed.ac.uk/teaching/courses/nat/slides/nat16.pdf)
 * Nature: [DNA computing: Molecules reach consensus](http://www.nature.com/nnano/journal/v8/n10/full/nnano.2013.202.html) ([pdf](http://www.dna.caltech.edu/Papers/two-domain-CRN-to-DNA-2013-news-views.pdf))
 * Scientific American Article: [DNA Drugs Come of Age](https://www.mcdb.ucla.edu/Research/Goldberg/HC70A_W12/pdf/DNADrugsComeOfAge.pdf)
 * [How DNA Computers Work](http://computer.howstuffworks.com/dna-computer.htm)
