@@ -11,6 +11,8 @@
   * [John Kimball's Biology Pages](http://home.comcast.net/~john.kimball1/BiologyPages/index.html)
   * [Molecular Programming](http://molecular-programming.org/)
   * [DIMACS: DNA Computing and Molecular Programming](http://www.dna-computing.org/index.html)
+* Research Programs for High School Students
+  * [Stanford STARS](http://www.stanfordstars.org/)
 
 ## Biological Computation Research Groups
 * [Caltech DNA and Natural Computation Group](http://dna.caltech.edu/DNAhome.html)
