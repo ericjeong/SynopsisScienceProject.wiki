@@ -36,6 +36,7 @@
 * Wikipedia: [Directionality](https://en.wikipedia.org/wiki/Directionality_%28molecular_biology%29)
 * Wikipedia: [Ribosome](https://en.wikipedia.org/wiki/Ribosome)
 * Wikipedia: [Gene Expression](https://en.wikipedia.org/wiki/Gene_expression)
+* Wikipedia: [Enzyme](https://en.wikipedia.org/wiki/Enzyme)
 
 ## MISC
 * [Adelman: Molecular Computation of Solutions to Combinatorial Problems](https://www.usc.edu/dept/molecular-science/papers/adleman-science.pdf)
