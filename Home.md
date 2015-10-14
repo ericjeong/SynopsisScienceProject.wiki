@@ -13,6 +13,7 @@
   * [DIMACS: DNA Computing and Molecular Programming](http://www.dna-computing.org/index.html)
 * Research Programs for High School Students
   * [Stanford STARS](http://www.stanfordstars.org/)
+  * [Princeton Research Opportunities](https://www.princeton.edu/research/students/research-opportunities/)
 
 ## Biological Computation Research Groups
 * [Caltech DNA and Natural Computation Group](http://dna.caltech.edu/DNAhome.html)
