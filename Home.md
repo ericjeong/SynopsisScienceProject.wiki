@@ -48,8 +48,9 @@
 * Wikipedia: [Enzyme](https://en.wikipedia.org/wiki/Enzyme)
 
 ## MISC
-* [Adelman: Molecular Computation of Solutions to Combinatorial Problems](https://www.usc.edu/dept/molecular-science/papers/adleman-science.pdf)
+* [**Adelman: Molecular Computation of Solutions to Combinatorial Problems**](https://www.usc.edu/dept/molecular-science/papers/adleman-science.pdf)
   * [Adelman's article](https://www.usc.edu/dept/molecular-science/papers/fp-sciam98.pdf)
+  * [Gonnick's comic]
   * [UCalgary slide](http://pages.cpsc.ucalgary.ca/~jacob/Courses/Winter2003/CPSC601-73/Slides/05-DNA-Computing-Apps.pdf)
   * [Edinburgh natural computing slides](http://www.inf.ed.ac.uk/teaching/courses/nat/slides/nat15.pdf)
   * [Edinburgh molecular computing slides](http://www.inf.ed.ac.uk/teaching/courses/nat/slides/nat16.pdf)
