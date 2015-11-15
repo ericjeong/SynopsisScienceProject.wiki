@@ -41,9 +41,14 @@
   * manipulating whole genomes to perform novel applicatinos of biotechnological and biomedical importance
   * integrating genome science with ecology and evolutionary biology
 
-# Molecular Biology
-* Wikipedia: [DNA Double Helix](https://en.wikipedia.org/wiki/Nucleic_acid_double_helix)
-* Wikipedia: [Nucleic Acid](https://en.wikipedia.org/wiki/Nucleic_acid)
-* Wikipedia: [Directionality](https://en.wikipedia.org/wiki/Directionality_%28molecular_biology%29)
-* Wikipedia: [Ribosome](https://en.wikipedia.org/wiki/Ribosome)
-* Wikipedia: [Enzyme](https://en.wikipedia.org/wiki/Enzyme)
+# Molecular Biology Basics
+* [DNA](https://en.wikipedia.org/wiki/DNA)
+  * [Genes](https://en.wikipedia.org/wiki/Gene): locus (region) of DNA that encodes a functional RNA or protein product, and is the molecular unit of heredity
+    * [DNA Double Helix](https://en.wikipedia.org/wiki/Nucleic_acid_double_helix)
+    * [Nucleic Acid](https://en.wikipedia.org/wiki/Nucleic_acid)
+    * [Directionality](https://en.wikipedia.org/wiki/Directionality_%28molecular_biology%29)
+* [RNA](https://en.wikipedia.org/wiki/RNA)
+* [Protein](https://en.wikipedia.org/wiki/protein)
+* [Ribosome](https://en.wikipedia.org/wiki/Ribosome)
+* [Enzyme](https://en.wikipedia.org/wiki/Enzyme)
+
