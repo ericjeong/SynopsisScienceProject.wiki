@@ -1,12 +1,13 @@
 # Genome Sequencing and Annotation
-* Basic method
-  * obtain blocks of DNA sequences
-  * blocks are serially assemlbed into contiguous stretches of sequences
-  * ultimately a whole sequence is obtained
-* In addition to individual genes, DNA sequence reveal information about
-  * cetromeres, telomeres
-  * variable distribution of GC content
-  * structure that influence recombination
+* **Genome sequencing** ([Wikipedia](https://en.wikipedia.org/wiki/Whole_genome_sequencing)): laboratory process that complete DNA sequence of an organism's genome at a single time
+  * Basic method
+    * obtain blocks of DNA sequences
+    * blocks are serially assemlbed into contiguous stretches of sequences
+    * ultimately a whole sequence is obtained
+  * In addition to individual genes, DNA sequence reveal information about
+    * cetromeres, telomeres
+    * variable distribution of GC content
+    * structure that influence recombination
 
 # Gene Expression and the Transcriptome
 * **Gene Expression** ([Wikipedia](https://en.wikipedia.org/wiki/Gene_expression)): The process by which information from a gene is used in the synthesis of a functional gene product
