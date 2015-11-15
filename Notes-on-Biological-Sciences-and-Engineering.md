@@ -27,7 +27,9 @@
   
 * **Functional genomics** ([Wikipedia](https://en.wikipedia.org/wiki/Functional_genomics)): documentatino of the functions fof large numbes of genes using mutational and recombinant molecular biological approaches
 
-# SNPs and Variation
+# SNP (Single-nucleotide polymorphism) and Variation
+* **SNP** ([Wikipedia](https://en.wikipedia.org/wiki/Single-nucleotide_polymorphism)): a variation in which single nucleotide may occur at some specific position in the genome, where each variation is present to some appreciable degree within a populatino (e.g. >1%)
+  * pronounced "snip" 
 
 # Integrative Genomics
 
