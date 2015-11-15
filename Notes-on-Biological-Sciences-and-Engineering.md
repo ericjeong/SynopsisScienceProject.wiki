@@ -1,5 +1,4 @@
-# Topics
-## Genome Sequencing and Annotation
+# Genome Sequencing and Annotation
 * Basic method
   * obtain blocks of DNA sequences
   * blocks are serially assemlbed into contiguous stretches of sequences
@@ -9,7 +8,7 @@
   * variable distribution of GC content
   * structure that influence recombination
 
-## Gene Expression and the Transcriptome
+# Gene Expression and the Transcriptome
 * **Gene Expression** ([Wikipedia](https://en.wikipedia.org/wiki/Gene_expression)): The process by which information from a gene is used in the synthesis of a functional gene product
   * **gene products** are often protens but can be functional RNA.
   * Genes are expressed by being transcribed into RNA, and this transcript may then be translated into protein
@@ -20,18 +19,18 @@
   * cDNA microarrays
   * oligonucleotide arrays
 
-## Proteomics and Functional Genomics
+# Proteomics and Functional Genomics
 * **Proteomics** ([Wikipedia](https://en.wikipedia.org/wiki/Proteomics)): large-scale studyy of **proteins**, particularly their structures and functions 
   * _Proteomics is a study of proteins while **genomics** is a study of genomes_
   * Proteins: main components of the physiological metabolic pathways of cells
   
 * **Functional genomics** ([Wikipedia](https://en.wikipedia.org/wiki/Functional_genomics)): documentatino of the functions fof large numbes of genes using mutational and recombinant molecular biological approaches
 
-## SNPs and Variation
+# SNPs and Variation
 
-## Integrative Genomics
+# Integrative Genomics
 
-## Molecular Biology
+# Molecular Biology
 * Wikipedia: [DNA Double Helix](https://en.wikipedia.org/wiki/Nucleic_acid_double_helix)
 * Wikipedia: [Nucleic Acid](https://en.wikipedia.org/wiki/Nucleic_acid)
 * Wikipedia: [Directionality](https://en.wikipedia.org/wiki/Directionality_%28molecular_biology%29)
