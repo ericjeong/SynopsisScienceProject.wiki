@@ -43,13 +43,6 @@
 * [MIT: Computational Biology](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-047-computational-biology-genomes-networks-evolution-fall-2008/)
 * [Edinburgh: Natural Computing](http://www.inf.ed.ac.uk/teaching/courses/nat/)
 
-## Molecular Biology
-* Wikipedia: [DNA Double Helix](https://en.wikipedia.org/wiki/Nucleic_acid_double_helix)
-* Wikipedia: [Nucleic Acid](https://en.wikipedia.org/wiki/Nucleic_acid)
-* Wikipedia: [Directionality](https://en.wikipedia.org/wiki/Directionality_%28molecular_biology%29)
-* Wikipedia: [Ribosome](https://en.wikipedia.org/wiki/Ribosome)
-* Wikipedia: [Gene Expression](https://en.wikipedia.org/wiki/Gene_expression)
-* Wikipedia: [Enzyme](https://en.wikipedia.org/wiki/Enzyme)
 
 ## MISC
 * [**Adelman: Molecular Computation of Solutions to Combinatorial Problems**](https://www.usc.edu/dept/molecular-science/papers/adleman-science.pdf)
