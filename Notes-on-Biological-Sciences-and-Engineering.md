@@ -2,16 +2,16 @@
 * **Genome sequencing** ([Wikipedia](https://en.wikipedia.org/wiki/Whole_genome_sequencing)): laboratory process that complete DNA sequence of an organism's genome at a single time
   * Basic method
     * obtain blocks of DNA sequences
-    * blocks are serially assemlbed into contiguous stretches of sequences
+    * blocks are serially assembled into contiguous stretches of sequences
     * ultimately a whole sequence is obtained
   * In addition to individual genes, DNA sequence reveal information about
-    * cetromeres, telomeres
+    * centromeres, telomeres
     * variable distribution of GC content
     * structure that influence recombination
 
 # Gene Expression and the Transcriptome
 * **Gene Expression** ([Wikipedia](https://en.wikipedia.org/wiki/Gene_expression)): The process by which information from a gene is used in the synthesis of a functional gene product
-  * **gene products** are often protens but can be functional RNA.
+  * **gene products** are often proteins but can be functional RNA.
   * Genes are expressed by being transcribed into RNA, and this transcript may then be translated into protein
 ![Gene expression](https://upload.wikimedia.org/wikipedia/commons/3/37/Genetic_code.svg)
 
@@ -25,11 +25,12 @@
   * _Proteomics is a study of proteins while **genomics** is a study of genomes_
   * Proteins: main components of the physiological metabolic pathways of cells
   
-* **Functional genomics** ([Wikipedia](https://en.wikipedia.org/wiki/Functional_genomics)): documentatino of the functions fof large numbes of genes using mutational and recombinant molecular biological approaches
+* **Functional genomics** ([Wikipedia](https://en.wikipedia.org/wiki/Functional_genomics)): documentatino of the functions of large numbers of genes using mutational and recombinant molecular biological approaches
 
 # SNP (Single-nucleotide polymorphism) and Variation
 * **SNP** ([Wikipedia](https://en.wikipedia.org/wiki/Single-nucleotide_polymorphism)): a variation in which single nucleotide may occur at some specific position in the genome, where each variation is present to some appreciable degree within a populatino (e.g. >1%)
   * pronounced "snip" 
+  * SNPs underlie differences in our susceptibility to disease
 
 # Integrative Genomics
 
