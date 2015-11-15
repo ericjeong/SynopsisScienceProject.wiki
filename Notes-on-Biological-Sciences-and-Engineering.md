@@ -1,5 +1,9 @@
 # Topics
 ## Genome Sequencing and Annotation
+* Basic method
+  * obtain blocks of DNA sequences
+  * blocks are serially assemlbed into contiguous stretches of sequences
+  * ultimately a whole sequence is obtained
 
 ## Gene Expression and the Transcriptome
 
