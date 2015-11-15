@@ -10,8 +10,12 @@
   * structure that influence recombination
 
 ## Gene Expression and the Transcriptome
+* **Transcriptome**: complete set of transcripts and their relative levels of expression in a particular cell or tissue type under defined conditions
+* Technologies for parallel analysis of expression of 1000s of gens
+  * cDNA microarrays
+  * oligonucleotide arrays
 
-## Protemics and Functional Genomics
+## Proteomics and Functional Genomics
 
 ## SNPs and Variation
 
