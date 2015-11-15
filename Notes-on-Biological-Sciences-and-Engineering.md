@@ -22,7 +22,7 @@
 
 ## Proteomics and Functional Genomics
 * **Proteomics** ([Wikipedia](https://en.wikipedia.org/wiki/Proteomics)): large-scale studyy of **proteins**, particularly their structures and functions 
-  * ''Proteomics is a study of proteins while **genomics** is a study of genomes''
+  * _Proteomics is a study of proteins while **genomics** is a study of genomes_
   * Proteins: main components of the physiological metabolic pathways of cells
   
 
