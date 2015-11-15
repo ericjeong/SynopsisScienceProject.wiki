@@ -13,7 +13,7 @@
 * **Gene Expression** ([Wikipedia](https://en.wikipedia.org/wiki/Gene_expression)): The process by which information from a gene is used in the synthesis of a functional gene product
   * **gene products** are often protens but can be functional RNA.
   * Genes are expressed by being transcribed into RNA, and this transcript may then be translated into protein
-![Gene expression](https://en.wikipedia.org/wiki/Gene_expression#/media/File:Genetic_code.svg)
+![Gene expression](https://upload.wikimedia.org/wikipedia/commons/3/37/Genetic_code.svg)
 
 * **Transcriptome**: complete set of transcripts and their relative levels of expression in a particular cell or tissue type under defined conditions
 * Technologies for parallel analysis of expression of 1000s of gens
