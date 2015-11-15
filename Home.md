@@ -15,6 +15,7 @@
   * **Tools**
     * [NUPACK](http://www.nupack.org/)
     * [BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi)
+  * [Biomedical Engineering](http://www.aboutbioscience.org/topics/biomedicalengineering)
 
 * **Research Programs for High School Students**
   * [Harvard Summer Internship](http://www.hsph.harvard.edu/diversity/summer-internship-opportunities/)
