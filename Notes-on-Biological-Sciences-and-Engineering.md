@@ -4,6 +4,10 @@
   * obtain blocks of DNA sequences
   * blocks are serially assemlbed into contiguous stretches of sequences
   * ultimately a whole sequence is obtained
+* In addition to individual genes, DNA sequence reveal information about
+  * cetromeres, telomeres
+  * variable distribution of GC content
+  * structure that influence recombination
 
 ## Gene Expression and the Transcriptome
 
