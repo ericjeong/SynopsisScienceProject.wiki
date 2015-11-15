@@ -25,6 +25,7 @@
   * _Proteomics is a study of proteins while **genomics** is a study of genomes_
   * Proteins: main components of the physiological metabolic pathways of cells
   
+* **Functional genomics** ([Wikipedia](https://en.wikipedia.org/wiki/Functional_genomics)): documentatino of the functions fof large numbes of genes using mutational and recombinant molecular biological approaches
 
 ## SNPs and Variation
 
