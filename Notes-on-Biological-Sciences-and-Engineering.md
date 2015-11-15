@@ -37,7 +37,7 @@
 * However, comprehensive catalgos of genomic and cellular constituents are combined with computational strategies for studying how the parts assemble into working wholes, genome science will begin to address problems such as:
   * predicting microbial and cellular phenotypic properties
   * ordering of genes and gene products into biochemical and developmental networks
-  * formulating in **silico hypotheses** for gene function that can be tested **in vivo**
+  * formulating **in silico** hypotheses for gene function that can be tested **in vivo**
   * manipulating whole genomes to perform novel applicatinos of biotechnological and biomedical importance
   * integrating genome science with ecology and evolutionary biology
 
