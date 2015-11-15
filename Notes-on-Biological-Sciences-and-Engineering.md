@@ -31,6 +31,9 @@
 
 ## Integrative Genomics
 
-# Misc
-* **PCR**: DNA 복제 기술: DNA 분자 수가 적어서 검출이 어려울 경우, 시그널을 강화하는 목적으로 사용
-* **Gel electrophoresis**: DNA 분자들을 분자량에 따라서 정렬하는 생화학적 기술
+## Molecular Biology
+* Wikipedia: [DNA Double Helix](https://en.wikipedia.org/wiki/Nucleic_acid_double_helix)
+* Wikipedia: [Nucleic Acid](https://en.wikipedia.org/wiki/Nucleic_acid)
+* Wikipedia: [Directionality](https://en.wikipedia.org/wiki/Directionality_%28molecular_biology%29)
+* Wikipedia: [Ribosome](https://en.wikipedia.org/wiki/Ribosome)
+* Wikipedia: [Enzyme](https://en.wikipedia.org/wiki/Enzyme)
