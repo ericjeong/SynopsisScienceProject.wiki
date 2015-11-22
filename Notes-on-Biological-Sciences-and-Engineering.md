@@ -41,7 +41,8 @@
   * manipulating whole genomes to perform novel applicatinos of biotechnological and biomedical importance
   * integrating genome science with ecology and evolutionary biology
 
-# Molecular Biology Basics
+# Molecular Biology 
+## Basics
 * [DNA](https://en.wikipedia.org/wiki/DNA)
   * [Genes](https://en.wikipedia.org/wiki/Gene): locus (region) of DNA that encodes a functional RNA or protein product, and is the molecular unit of heredity
     * [DNA Double Helix](https://en.wikipedia.org/wiki/Nucleic_acid_double_helix)
@@ -51,4 +52,5 @@
 * [Protein](https://en.wikipedia.org/wiki/protein)
 * [Ribosome](https://en.wikipedia.org/wiki/Ribosome)
 * [Enzyme](https://en.wikipedia.org/wiki/Enzyme)
-
+## Central dogma:
+* [Central dogma paper](http://www.dna.caltech.edu/courses/cs191/paperscs191/CrickCentralDogma1970.pdf)
