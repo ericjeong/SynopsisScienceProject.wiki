@@ -52,6 +52,8 @@
 * [Protein](https://en.wikipedia.org/wiki/protein)
 * [Ribosome](https://en.wikipedia.org/wiki/Ribosome)
 * [Enzyme](https://en.wikipedia.org/wiki/Enzyme)
-
-## Central dogma of Molecular Biology
 * [Central dogma paper](http://www.dna.caltech.edu/courses/cs191/paperscs191/CrickCentralDogma1970.pdf)
+
+# Biomolecular Computing
+## Chemical Reaction Networks
+* Chmincal reaction network ([Wikipedia](https://en.wikipedia.org/wiki/Chemical_reaction_network_theory)): models the behavior of real world chemical systems
