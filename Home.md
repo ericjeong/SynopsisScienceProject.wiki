@@ -9,10 +9,11 @@
 * Science Fairs
   * [**Synopsys Science Fair**](http://science-fair.org/)
     * [Project categories](https://science-fair.org/rules-and-registration/project-categories/)
+
 * Biotechnology Websites
   * [NCBI (National Center for Biotechnology Information)](http://www.ncbi.nlm.nih.gov/)
   * [John Kimball's Biology Pages](http://home.comcast.net/~john.kimball1/BiologyPages/index.html)
-  * [Molecular Programming](http://molecular-programming.org/)
+  * **[Molecular Programming](http://molecular-programming.org/)**
     * [BIOMOD](http://biomod.net/)
   * [DIMACS: DNA Computing and Molecular Programming](http://www.dna-computing.org/index.html)
   * **Tools**
