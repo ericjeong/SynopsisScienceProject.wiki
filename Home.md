@@ -9,6 +9,7 @@
 * Science Fairs
   * [**Synopsys Science Fair**](http://science-fair.org/)
     * [Project categories](https://science-fair.org/rules-and-registration/project-categories/)
+    * [Awards](https://www.science-fair.org/database/project_awards.php?school_year=1213&all&special_order)
 
 * Biotechnology Websites
   * [NCBI (National Center for Biotechnology Information)](http://www.ncbi.nlm.nih.gov/)
