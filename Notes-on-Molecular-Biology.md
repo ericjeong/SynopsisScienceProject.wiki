@@ -24,4 +24,3 @@
     * Bacteria: some are useful to human but some cause disease
     * Archaea: single-celled microorganisms, which doesn't cause diseases
 
-
