@@ -21,7 +21,7 @@
 * Eukaryotic vs prokaryotic cells
   * **Eukaryotic cells**: has **nucleus**, a chamber within the cells separated by membrance and contains the DNA
   * **Prokaryotic cells**: doesn't have nucleus; smaller than eukaryotic cells
-    * Bacteria: 
-    * Archaea: doesn't cause disease
+    * Bacteria: some are useful to human but some cause disease
+    * Archaea: single-celled microorganisms, which doesn't cause diseases
 
 
