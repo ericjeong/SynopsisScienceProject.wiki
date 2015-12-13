@@ -7,8 +7,8 @@
 
 ## Websites
 * Science Fairs
-  * [**Advanced project guide**](http://www.sciencebuddies.org/science-fair-projects/competitions_index.shtml)
-    * [**Finding a mentor**](http://www.sciencebuddies.org/science-fair-projects/top_science-fair_mentors.shtml)
+  * [**Advanced Project Guide**](http://www.sciencebuddies.org/science-fair-projects/competitions_index.shtml)
+    * [**HOWTO: Finding a mentor**](http://www.sciencebuddies.org/science-fair-projects/top_science-fair_mentors.shtml)
   * [**Synopsys Science Fair**](http://science-fair.org/)
     * [Project categories](https://science-fair.org/rules-and-registration/project-categories/)
     * [Awards](https://www.science-fair.org/database/project_awards.php?school_year=1213&all&special_order)
