@@ -18,8 +18,10 @@
 * cells respond to signals by changing existing molecules or making new ones
 * DNA code creates cellular works like proteins that control how your cells function
 ## Bacteria and Viruses
-* Prokaryotic cell
-** Bacteria: 
-** Archaea: doesn't cause disease
+* Eukaryotic vs prokaryotic cells
+  * **Eukaryotic cells**: has **nucleus**, a chamber within the cells separated by membrance and contains the DNA
+  * **Prokaryotic cells**: doesn't have nucleus; smaller than eukaryotic cells
+    * Bacteria: 
+    * Archaea: doesn't cause disease
 
 
