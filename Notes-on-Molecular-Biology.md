@@ -7,9 +7,10 @@
     * [Genetic code](https://en.wikipedia.org/wiki/Genetic_code)
 * [RNA](https://en.wikipedia.org/wiki/RNA)
 * [Protein](https://en.wikipedia.org/wiki/protein)
+  * [Enzyme](https://en.wikipedia.org/wiki/Enzyme)
+  * [List of enzymes](https://en.wikipedia.org/wiki/List_of_enzymes)
 * [Ribosome](https://en.wikipedia.org/wiki/Ribosome): workbench on which proteins are made
   * made of two types of molecules (rRNA) and proteins
-* [Enzyme](https://en.wikipedia.org/wiki/Enzyme)
 * [Central dogma paper](http://www.dna.caltech.edu/courses/cs191/paperscs191/CrickCentralDogma1970.pdf)
 * [Genetic code](https://en.wikipedia.org/wiki/Genetic_code)
   * [Codon degeneracy](https://en.wikipedia.org/wiki/Codon_degeneracy)
