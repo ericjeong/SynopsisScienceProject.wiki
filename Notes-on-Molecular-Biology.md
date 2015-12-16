@@ -11,7 +11,8 @@
   * made of two types of molecules (rRNA) and proteins
 * [Enzyme](https://en.wikipedia.org/wiki/Enzyme)
 * [Central dogma paper](http://www.dna.caltech.edu/courses/cs191/paperscs191/CrickCentralDogma1970.pdf)
-* [Codon degeneracy](https://en.wikipedia.org/wiki/Codon_degeneracy)
+* [Genetic code](https://en.wikipedia.org/wiki/Genetic_code)
+  * [Codon degeneracy](https://en.wikipedia.org/wiki/Codon_degeneracy)
   * [Synonymous substitution](https://en.wikipedia.org/wiki/Synonymous_substitution)
 
 # Cells
