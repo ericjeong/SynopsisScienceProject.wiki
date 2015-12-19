@@ -19,7 +19,7 @@
   * [Harvard Summer Internship](http://www.hsph.harvard.edu/diversity/summer-internship-opportunities/): ??/??/2016
   * [Stanford STARS](http://www.stanfordstars.org/): ??/??/2016
   * [Princeton Research Opportunities](https://www.princeton.edu/research/students/research-opportunities/): ??/??/2016
-
+  * [UCSB](http://summer.ucsb.edu/public/category/programStream.do?method=load&selectedProgramAreaId=10251&selectedProgramStreamId=32279&leftNav=true)
 
 ## Websites
 * Biotechnology Websites
