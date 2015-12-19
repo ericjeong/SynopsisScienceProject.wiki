@@ -8,7 +8,7 @@
 * **[[Notes on Biological Sciences and Engineering]]**
 
 ## Science Fair and Summer Internship
-* Science Fairs
+* **Science Fairs**
   * [**Advanced Project Guide**](http://www.sciencebuddies.org/science-fair-projects/competitions_index.shtml)
     * [**HOWTO: Finding a mentor**](http://www.sciencebuddies.org/science-fair-projects/top_science-fair_mentors.shtml)
   * [**Synopsys Science Fair**](http://science-fair.org/)
