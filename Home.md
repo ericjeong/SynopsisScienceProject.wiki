@@ -9,16 +9,17 @@
 
 ## Science Fair and Summer Internship
 * **Science Fairs**
-  * [**Advanced Project Guide**](http://www.sciencebuddies.org/science-fair-projects/competitions_index.shtml)
+  * [Advanced Project Guide](http://www.sciencebuddies.org/science-fair-projects/competitions_index.shtml)
     * [**HOWTO: Finding a mentor**](http://www.sciencebuddies.org/science-fair-projects/top_science-fair_mentors.shtml)
-  * [**Synopsys Science Fair**](http://science-fair.org/)
+  * [**Amgen BioGENEius**](http://www.biotechinstitute.org/go.cfm?do=Page.View&pid=42): Deadline - 1/??/2016
+  * [Synopsys Science Fair](http://science-fair.org/)
     * [Project categories](https://science-fair.org/rules-and-registration/project-categories/)
     * [Awards](https://www.science-fair.org/database/project_awards.php?school_year=1213&all&special_order)
 
 * **Internship Programs**
-  * [Harvard Summer Internship](http://www.hsph.harvard.edu/diversity/summer-internship-opportunities/)
-  * [Stanford STARS](http://www.stanfordstars.org/)
-  * [Princeton Research Opportunities](https://www.princeton.edu/research/students/research-opportunities/)
+  * [Harvard Summer Internship](http://www.hsph.harvard.edu/diversity/summer-internship-opportunities/): ??/??/2016
+  * [Stanford STARS](http://www.stanfordstars.org/): ??/??/2016
+  * [Princeton Research Opportunities](https://www.princeton.edu/research/students/research-opportunities/): ??/??/2016
 
 
 ## Websites
