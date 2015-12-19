@@ -7,7 +7,7 @@
 * **[[Notes on Genomic Sciences]]**
 * **[[Notes on Biological Sciences and Engineering]]**
 
-## Websites
+## Science Fair and Summer Internship
 * Science Fairs
   * [**Advanced Project Guide**](http://www.sciencebuddies.org/science-fair-projects/competitions_index.shtml)
     * [**HOWTO: Finding a mentor**](http://www.sciencebuddies.org/science-fair-projects/top_science-fair_mentors.shtml)
@@ -15,6 +15,13 @@
     * [Project categories](https://science-fair.org/rules-and-registration/project-categories/)
     * [Awards](https://www.science-fair.org/database/project_awards.php?school_year=1213&all&special_order)
 
+* **Internship Programs**
+  * [Harvard Summer Internship](http://www.hsph.harvard.edu/diversity/summer-internship-opportunities/)
+  * [Stanford STARS](http://www.stanfordstars.org/)
+  * [Princeton Research Opportunities](https://www.princeton.edu/research/students/research-opportunities/)
+
+
+## Websites
 * Biotechnology Websites
   * [NCBI (National Center for Biotechnology Information)](http://www.ncbi.nlm.nih.gov/)
   * [John Kimball's Biology Pages](http://home.comcast.net/~john.kimball1/BiologyPages/index.html)
@@ -25,11 +32,6 @@
     * [NUPACK](http://www.nupack.org/)
     * [BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi)
   * [Biomedical Engineering](http://www.aboutbioscience.org/topics/biomedicalengineering)
-
-* **Research Programs for High School Students**
-  * [Harvard Summer Internship](http://www.hsph.harvard.edu/diversity/summer-internship-opportunities/)
-  * [Stanford STARS](http://www.stanfordstars.org/)
-  * [Princeton Research Opportunities](https://www.princeton.edu/research/students/research-opportunities/)
 
 ## Biological Engineering/Computation Research Groups
 * [Harvard Molecular Systems Lab](http://yin.hms.harvard.edu/)
