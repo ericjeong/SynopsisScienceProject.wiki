@@ -21,6 +21,16 @@
   * [Princeton Research Opportunities](https://www.princeton.edu/research/students/research-opportunities/): ??/??/2016
   * [UCSB](http://summer.ucsb.edu/public/category/programStream.do?method=load&selectedProgramAreaId=10251&selectedProgramStreamId=32279&leftNav=true): ///
   * [SIP](http://ucsc-sip.org/program-details/apply-now/): ///
+  * [Simons](http://www.stonybrook.edu/commcms/simons/applying_to/nomination.html)
+  * [UCD Young Scholors Program](http://ysp.ucdavis.edu/application)
+  * [Stanford Canary Center](http://canarycenter.stanford.edu/internship-program.html)
+  * [Garcia](http://www.stonybrook.edu/commcms/garcia/applying/HS%20instruction.html)
+  * [BU Internship](http://www.bu.edu/summer/high-school-programs/research/internship.shtml)
+  * [U of Iowa Summer Research](http://www2.education.uiowa.edu/belinblank/students/summer/Classes.aspx?P=SSTP)
+  * [Aspirnaut Summer Research Internship](http://www.aspirnaut.org/what-we-do/summer-research-internship-for-rural-high-school-students/)
+  * [Stanford Gene Camp](http://scgpm.stanford.edu/genecamp2016.html)
+  
+
 ## Websites
 * Biotechnology Websites
   * [NCBI (National Center for Biotechnology Information)](http://www.ncbi.nlm.nih.gov/)
