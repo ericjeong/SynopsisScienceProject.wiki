@@ -16,7 +16,6 @@
     * [Awards](https://www.science-fair.org/database/project_awards.php?school_year=1213&all&special_order)
 
 * **Internship Programs**
-  * [Harvard Summer Internship](http://www.hsph.harvard.edu/diversity/summer-internship-opportunities/): ??/??/2016
   * [Stanford STARS](http://www.stanfordstars.org/): 01/15/2016
   * [Princeton Research Opportunities](https://www.princeton.edu/research/students/research-opportunities/): ??/??/2016
   * [UCSB](http://summer.ucsb.edu/public/category/programStream.do?method=load&selectedProgramAreaId=10251&selectedProgramStreamId=32279&leftNav=true): 03/18/2016(rolling)
