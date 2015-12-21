@@ -5,7 +5,7 @@
 * [[Notes on Molecular Biology]]
 * [[Notes on Genomic Sciences]]
 * [[Notes on Biological Sciences and Engineering]]
-* [Notes on Big Data/Cloud Computing]([https://github.com/mvcode/doc/wiki/Hadoop)
+* [Notes on Big Data/Cloud Computing](https://github.com/mvcode/doc/wiki/Hadoop)
 
 ## Science Fair and Summer Internship
 * **Science Fairs**
