@@ -26,7 +26,7 @@
   * [BU Internship](http://www.bu.edu/summer/high-school-programs/research/internship.shtml): 03/01/2016
   * [UCSB](http://summer.ucsb.edu/public/category/programStream.do?method=load&selectedProgramAreaId=10251&selectedProgramStreamId=32279&leftNav=true): 03/18/2016(rolling)
   * [UCD Young Scholors Program](http://ysp.ucdavis.edu/application): 03/17/2016
-  * [Stanford Gene Camp](http://scgpm.stanford.edu/genecamp2016.html)
+  * [Stanford Gene Camp](http://scgpm.stanford.edu/genecamp2016.html): 02/01/16 ~ 03/04/16
   * [SIP](http://ucsc-sip.org/program-details/apply-now/): 03/18/16 ~ 04/05/16
 
 ## Websites
