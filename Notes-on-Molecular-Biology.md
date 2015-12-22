@@ -11,7 +11,10 @@
   * [List of enzymes](https://en.wikipedia.org/wiki/List_of_enzymes)
 * [Ribosome](https://en.wikipedia.org/wiki/Ribosome): workbench on which proteins are made
   * made of two types of molecules (rRNA) and proteins
-* [Central dogma paper](http://www.dna.caltech.edu/courses/cs191/paperscs191/CrickCentralDogma1970.pdf)
+* **Central dogma**
+  * [wikipage](https://en.wikipedia.org/wiki/Central_dogma_of_molecular_biology)
+  * [Central dogma paper](http://www.dna.caltech.edu/courses/cs191/paperscs191/CrickCentralDogma1970.pdf)
+  * [utah learn genetics](http://learn.genetics.utah.edu/content/molecules/centraldogma/)
 * [Genetic code](https://en.wikipedia.org/wiki/Genetic_code)
   * [Codon degeneracy](https://en.wikipedia.org/wiki/Codon_degeneracy)
   * [Synonymous substitution](https://en.wikipedia.org/wiki/Synonymous_substitution)
