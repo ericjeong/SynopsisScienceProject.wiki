@@ -4,7 +4,7 @@
     * [DNA Double Helix](https://en.wikipedia.org/wiki/Nucleic_acid_double_helix)
     * [Nucleic Acid](https://en.wikipedia.org/wiki/Nucleic_acid)
     * [Directionality](https://en.wikipedia.org/wiki/Directionality_%28molecular_biology%29)
-    * [Genetic code](https://en.wikipedia.org/wiki/Genetic_code)
+
 * [RNA](https://en.wikipedia.org/wiki/RNA)
 * [Protein](https://en.wikipedia.org/wiki/protein)
   * [Enzyme](https://en.wikipedia.org/wiki/Enzyme)
