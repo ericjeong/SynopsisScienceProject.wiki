@@ -42,6 +42,13 @@
     * [BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi)
   * [Biomedical Engineering](http://www.aboutbioscience.org/topics/biomedicalengineering)
 
+## Topics
+* Stress and Genes
+
+## Misc
+* [[Notes on Genomic Sciences]]
+* [[Notes on Biological Sciences and Engineering]]
+
 ## Biological Engineering/Computation Research Groups
 * [Harvard Molecular Systems Lab](http://yin.hms.harvard.edu/)
 * MIT Synthetic Biology
@@ -54,9 +61,6 @@
   * [Luca Cardelli](http://lucacardelli.name)
   * [Andrew Phillips](http://research.microsoft.com/en-us/people/aphillip/)
 
-## Misc
-* [[Notes on Genomic Sciences]]
-* [[Notes on Biological Sciences and Engineering]]
 
 ***
 ![DNA](https://upload.wikimedia.org/wikipedia/commons/3/37/Difference_DNA_RNA-EN.svg)
