@@ -15,7 +15,9 @@
 * Finding out about a protein by its name (find publications about the protein)
   * PubMed: http://www.ncbi.nlm.nih.gov/entrez
 * Retrieving protein sequence
-  * ExPASy: http://www.uniprot.org/ (previously, http://www.expasy.org/sprot)
+  * ExPASy: http://www.uniprot.org (previously, http://www.expasy.org/sprot)
+* Comparing protein sequences
+  * BLAST: http://www.ncbi.nlm.nih.gov/BLAST
 
 ## DNA Sequence Analysis
 
