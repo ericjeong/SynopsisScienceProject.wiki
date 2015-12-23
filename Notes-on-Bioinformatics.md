@@ -2,8 +2,15 @@
 ## Protein Sequence Analysis
 ### Overview
 * **proteins** are composed of **amino acids**
-* there are 20 amino acids
+  * there are 20 types of amino acids (e.g. glycine, leucine, glutamine, ...)
+  * there are >100,000 types of proteins
+* a type of protein always contains precisely the same number of total amino acids (generically called **residues**)
+  * e.g. insulin = (30 glycines + 44 alanines + 5 tyrosines + 14 glutamines + ...)
+  * amino acids are linked together as a chain
+*
+
 ## DNA Sequence Analysis
+
 ## RNA Sequence Analysis
 
 
