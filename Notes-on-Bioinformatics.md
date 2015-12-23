@@ -13,7 +13,7 @@
 
 ### Howto
 * Finding out about a protein by its name
-  * [http://www.ncbi.nlm.nih.gov/entrez]
+  * PubMed: http://www.ncbi.nlm.nih.gov/entrez
 
 ## DNA Sequence Analysis
 
