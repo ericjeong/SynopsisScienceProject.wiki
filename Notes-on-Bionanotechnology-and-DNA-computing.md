@@ -1,7 +1,7 @@
 # Resources
 ## Websites
 * [DIMACS: DNA Computing and Molecular Programming](http://www.dna-computing.org/index.html)
-* [Molecular Programming](http://molecular-programming.org/)**
+* [Molecular Programming](http://molecular-programming.org/) 
     * [BIOMOD](http://biomod.net/)
 
 ## Papers
