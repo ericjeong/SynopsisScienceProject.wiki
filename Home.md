@@ -5,9 +5,9 @@
 * [[Notes on Molecular Biology]]
   * [[Notes on Genomic Sciences]]
   * [John Kimball's Biology Pages](http://home.comcast.net/~john.kimball1/BiologyPages/index.html)
-* [[Notes on Bioinformatics]]
+* **[[Notes on Bioinformatics]]**
   * [Notes on Big Data/Cloud Computing](https://github.com/mvcode/doc/wiki/Hadoop)
-* [[Notes on Bionanotechnology and DNA computing]]
+* **[[Notes on Bionanotechnology and DNA computing]]**
 
 ## Science Fair and Summer Internship
 * **Science Fairs**
