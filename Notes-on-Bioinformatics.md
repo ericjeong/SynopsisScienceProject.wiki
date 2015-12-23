@@ -7,7 +7,7 @@
 * a type of protein always contains precisely the same number of total amino acids (generically called **residues**)
   * e.g. insulin = (30 glycines + 44 alanines + 5 tyrosines + 14 glutamines + ...)
   * amino acids are linked together as a chain
-*
+  * e.g. insulin consists of 110 residues (MALWMRLLPLLALLALWGPDPAA...)
 
 ## DNA Sequence Analysis
 
