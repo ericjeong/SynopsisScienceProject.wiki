@@ -1,4 +1,9 @@
 # Resources
+## Websites
+* [DIMACS: DNA Computing and Molecular Programming](http://www.dna-computing.org/index.html)
+* [Molecular Programming](http://molecular-programming.org/)**
+    * [BIOMOD](http://biomod.net/)
+
 ## Papers
 * [Programmable chemical controllers made from DNA](http://groups.molbiosci.northwestern.edu/horvath/journClubArticles/JC_for_November%2022,%202013.pdf)
   * [Presentation slide](http://www.chemie.unibas.ch/~apgamiz/seminars2013/oct31_2013/5min_Florent.pdf)
@@ -14,6 +19,19 @@ Networks](http://web.cs.ucdavis.edu/~doty/papers/dfccrn.pdf)
 * [Stanford: Computational Biology](http://web.stanford.edu/class/cs262/cgi-bin/index.php)
 * [MIT: Computational Biology](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-047-computational-biology-genomes-networks-evolution-fall-2008/)
 * [Edinburgh: Natural Computing](http://www.inf.ed.ac.uk/teaching/courses/nat/)
+
+## Research groups
+* [Harvard Molecular Systems Lab](http://yin.hms.harvard.edu/)
+* MIT Synthetic Biology
+  * [Collins Lab](http://collinslab.mit.edu/)
+* [Caltech DNA and Natural Computation Group](http://dna.caltech.edu/DNAhome.html)
+  * [Winfree Lab](http://centrosome.caltech.edu/~winfree/)
+  * [D. Zhang's PhD Thesis: Dynamic DNA Strand Displacement Circuits](http://www.dna.caltech.edu/Papers/david-yu-zhang-thesis.pdf)
+* [Microsoft Research: Programming DNA Circuits](http://research.microsoft.com/en-us/projects/dna/)
+  * [A. Phillips and L. Cardelli: Programming Language for Composable DNA Circuits](http://lucacardelli.name/Papers/A%20Programming%20Language%20for%20Composable%20DNA%20Circuits.pdf)
+  * [Luca Cardelli](http://lucacardelli.name)
+  * [Andrew Phillips](http://research.microsoft.com/en-us/people/aphillip/)
+
 
 # Topics
 ## Chemical Reaction Networks
