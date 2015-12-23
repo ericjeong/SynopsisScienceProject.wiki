@@ -37,6 +37,7 @@ Networks](http://web.cs.ucdavis.edu/~doty/papers/dfccrn.pdf)
 # Topics
 ## Chemical Reaction Networks
 * Chmincal reaction network ([Wikipedia](https://en.wikipedia.org/wiki/Chemical_reaction_network_theory)): models the behavior of real world chemical systems
+* [[Notes on CRN]]
 
 ## DNA Circuits
 * DNA Strand Displacement Tool ([DSD](http://research.microsoft.com/en-us/projects/dna/)): Language for designing/simulating computational devices made of DNA
