@@ -3,8 +3,9 @@
 
 ## Notes
 * [[Notes on Molecular Biology]]
+  * [[Notes on Genomic Sciences]]
 * [[Notes on Bioinformatics]]
-* [Notes on Big Data/Cloud Computing](https://github.com/mvcode/doc/wiki/Hadoop)
+  * [Notes on Big Data/Cloud Computing](https://github.com/mvcode/doc/wiki/Hadoop)
 * [[Notes on Bionanotechnology and DNA computing]]
 
 ## Science Fair and Summer Internship
@@ -35,32 +36,10 @@
 * Biotechnology Websites
   * [NCBI (National Center for Biotechnology Information)](http://www.ncbi.nlm.nih.gov/)
   * [John Kimball's Biology Pages](http://home.comcast.net/~john.kimball1/BiologyPages/index.html)
-  * **[Molecular Programming](http://molecular-programming.org/)**
-    * [BIOMOD](http://biomod.net/)
-  * [DIMACS: DNA Computing and Molecular Programming](http://www.dna-computing.org/index.html)
-  * **Tools**
-    * [NUPACK](http://www.nupack.org/)
-    * [BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi)
-  * [Biomedical Engineering](http://www.aboutbioscience.org/topics/biomedicalengineering)
+
 
 ## Topics
 * Stress and Genes
-
-## Misc
-* [[Notes on Genomic Sciences]]
-* [[Biological Sciences and Engineering]]
-
-## Biological Engineering/Computation Research Groups
-* [Harvard Molecular Systems Lab](http://yin.hms.harvard.edu/)
-* MIT Synthetic Biology
-  * [Collins Lab](http://collinslab.mit.edu/)
-* [Caltech DNA and Natural Computation Group](http://dna.caltech.edu/DNAhome.html)
-  * [Winfree Lab](http://centrosome.caltech.edu/~winfree/)
-  * [D. Zhang's PhD Thesis: Dynamic DNA Strand Displacement Circuits](http://www.dna.caltech.edu/Papers/david-yu-zhang-thesis.pdf)
-* [Microsoft Research: Programming DNA Circuits](http://research.microsoft.com/en-us/projects/dna/)
-  * [A. Phillips and L. Cardelli: Programming Language for Composable DNA Circuits](http://lucacardelli.name/Papers/A%20Programming%20Language%20for%20Composable%20DNA%20Circuits.pdf)
-  * [Luca Cardelli](http://lucacardelli.name)
-  * [Andrew Phillips](http://research.microsoft.com/en-us/people/aphillip/)
 
 
 ***
