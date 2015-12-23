@@ -1,5 +1,6 @@
 # Resources
 ## Websites
+* [Wiki: DNA Nanotechnology](https://en.wikipedia.org/wiki/DNA_nanotechnology)
 * [DIMACS: DNA Computing and Molecular Programming](http://www.dna-computing.org/index.html)
 * [Molecular Programming](http://molecular-programming.org/) 
     * [BIOMOD](http://biomod.net/)
@@ -37,12 +38,15 @@ Networks](http://web.cs.ucdavis.edu/~doty/papers/dfccrn.pdf)
 ## Chemical Reaction Networks
 * Chmincal reaction network ([Wikipedia](https://en.wikipedia.org/wiki/Chemical_reaction_network_theory)): models the behavior of real world chemical systems
 
-## Nucleic Acid Circuits
+## DNA Circuits
 * DNA Strand Displacement Tool ([DSD](http://research.microsoft.com/en-us/projects/dna/)): Language for designing/simulating computational devices made of DNA
   * uses **DNA strand displacement** as the main computational mechanism -- allows to design devices solely in terms of nucleic acids, without the need for additional components
   * [Youtube video on DSD](https://www.youtube.com/watch?v=_cEkIwMYypo)
   * [Phillis/Cardelli's paper](http://research.microsoft.com/apps/pubs/default.aspx?id=80784)
 
+## Self-assembly of proteins
+
+## Protein folding
 
 ## DNA Computing
 * [**Adelman: Molecular Computation of Solutions to Combinatorial Problems**](https://www.usc.edu/dept/molecular-science/papers/adleman-science.pdf)
