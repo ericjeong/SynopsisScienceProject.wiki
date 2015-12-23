@@ -1,3 +1,6 @@
+![DNA](https://upload.wikimedia.org/wikipedia/commons/3/37/Difference_DNA_RNA-EN.svg)
+***
+
 # Molecular Biology Basics
 * [DNA](https://en.wikipedia.org/wiki/DNA)
   * [Genes](https://en.wikipedia.org/wiki/Gene): locus (region) of DNA that encodes a functional RNA or protein product, and is the molecular unit of heredity
