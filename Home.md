@@ -15,8 +15,7 @@
     * [**HOWTO: Finding a mentor**](http://www.sciencebuddies.org/science-fair-projects/top_science-fair_mentors.shtml)
   * [**Amgen BioGENEius**](http://www.biotechinstitute.org/go.cfm?do=Page.View&pid=42): Deadline - 1/??/2016
   * [Synopsys Science Fair](http://science-fair.org/)
-    * [Project categories](https://science-fair.org/rules-and-registration/project-categories/)
-    * [Awards](https://www.science-fair.org/database/project_awards.php?school_year=1213&all&special_order)
+    * [Project categories](https://science-fair.org/rules-and-registration/project-categories/),  [Awards](https://www.science-fair.org/database/project_awards.php?school_year=1213&all&special_order)
 
 * **Internship Programs**
   * [Stanford STARS](http://www.stanfordstars.org/): 01/15/2016
