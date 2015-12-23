@@ -12,8 +12,10 @@
 * determination of protein sequence is much more difficult than sequencing DNA
 
 ### Howto
-* Finding out about a protein by its name
+* Finding out about a protein by its name (find publications about the protein)
   * PubMed: http://www.ncbi.nlm.nih.gov/entrez
+* Retrieving protein sequence
+  * ExPASy: http://www.expasy.org/sprot
 
 ## DNA Sequence Analysis
 
