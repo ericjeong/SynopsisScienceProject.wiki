@@ -11,6 +11,10 @@
     * Sanger got Nobel prize for finding this sequence of insulin 
 * determination of protein sequence is much more difficult than sequencing DNA
 
+### Howto
+* Finding out about a protein by its name
+  * [http://www.ncbi.nlm.nih.gov/entrez]
+
 ## DNA Sequence Analysis
 
 ## RNA Sequence Analysis
