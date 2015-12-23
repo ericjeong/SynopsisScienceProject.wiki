@@ -8,6 +8,8 @@
   * e.g. insulin = (30 glycines + 44 alanines + 5 tyrosines + 14 glutamines + ...)
   * amino acids are linked together as a chain
   * e.g. insulin consists of 110 residues (MALWMRLLPLLALLALWGPDPAA...)
+    * Sanger got Nobel prize for finding this sequence of insulin 
+* determination of protein sequence is much more difficult than sequencing DNA
 
 ## DNA Sequence Analysis
 
