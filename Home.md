@@ -3,8 +3,7 @@
 
 ## Notes
 * [[Notes on Molecular Biology]]
-* [[Notes on Genomic Sciences]]
-* [[Notes on Biological Sciences and Engineering]]
+* [[Notes on Bioinformatics]]
 * [Notes on Big Data/Cloud Computing](https://github.com/mvcode/doc/wiki/Hadoop)
 
 ## Science Fair and Summer Internship
@@ -53,6 +52,10 @@
   * [A. Phillips and L. Cardelli: Programming Language for Composable DNA Circuits](http://lucacardelli.name/Papers/A%20Programming%20Language%20for%20Composable%20DNA%20Circuits.pdf)
   * [Luca Cardelli](http://lucacardelli.name)
   * [Andrew Phillips](http://research.microsoft.com/en-us/people/aphillip/)
+
+## Misc
+* [[Notes on Genomic Sciences]]
+* [[Notes on Biological Sciences and Engineering]]
 
 ***
 ![DNA](https://upload.wikimedia.org/wikipedia/commons/3/37/Difference_DNA_RNA-EN.svg)
