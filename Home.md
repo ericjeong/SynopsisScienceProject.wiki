@@ -4,6 +4,7 @@
 ## Notes
 * [[Notes on Molecular Biology]]
   * [[Notes on Genomic Sciences]]
+  * [John Kimball's Biology Pages](http://home.comcast.net/~john.kimball1/BiologyPages/index.html)
 * [[Notes on Bioinformatics]]
   * [Notes on Big Data/Cloud Computing](https://github.com/mvcode/doc/wiki/Hadoop)
 * [[Notes on Bionanotechnology and DNA computing]]
@@ -30,17 +31,8 @@
   * [UCD Young Scholors Program](http://ysp.ucdavis.edu/application): 03/17/2016
   * [Stanford Gene Camp](http://scgpm.stanford.edu/genecamp2016.html): 02/01/16 ~ 03/04/16
   * [SIP](http://ucsc-sip.org/program-details/apply-now/): 03/18/16 ~ 04/05/16
-
-## Websites
-* BioStars: https://www.biostars.org/
-* Biotechnology Websites
-  * [NCBI (National Center for Biotechnology Information)](http://www.ncbi.nlm.nih.gov/)
-  * [John Kimball's Biology Pages](http://home.comcast.net/~john.kimball1/BiologyPages/index.html)
-
+* **BioStars**: https://www.biostars.org/
 
 ## Topics
 * Stress and Genes
-
-
-***
-![DNA](https://upload.wikimedia.org/wikipedia/commons/3/37/Difference_DNA_RNA-EN.svg)
+* CRN synthesis
