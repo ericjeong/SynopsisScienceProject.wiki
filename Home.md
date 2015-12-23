@@ -30,6 +30,7 @@
   * [SIP](http://ucsc-sip.org/program-details/apply-now/): 03/18/16 ~ 04/05/16
 
 ## Websites
+* BioStars: https://www.biostars.org/
 * Biotechnology Websites
   * [NCBI (National Center for Biotechnology Information)](http://www.ncbi.nlm.nih.gov/)
   * [John Kimball's Biology Pages](http://home.comcast.net/~john.kimball1/BiologyPages/index.html)
