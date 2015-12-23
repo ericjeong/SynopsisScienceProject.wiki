@@ -18,6 +18,8 @@
   * ExPASy: http://www.uniprot.org (previously, http://www.expasy.org/sprot)
 * Comparing protein sequences
   * BLAST: http://www.ncbi.nlm.nih.gov/BLAST
+* Protein information 
+  * Georgetown PIR: http://pir.georgetown.edu/
 
 ## DNA Sequence Analysis
 
