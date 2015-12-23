@@ -5,6 +5,7 @@
 * [[Notes on Molecular Biology]]
 * [[Notes on Bioinformatics]]
 * [Notes on Big Data/Cloud Computing](https://github.com/mvcode/doc/wiki/Hadoop)
+* [[Notes on Bionanotechnology and DNA computing]]
 
 ## Science Fair and Summer Internship
 * **Science Fairs**
@@ -47,7 +48,7 @@
 
 ## Misc
 * [[Notes on Genomic Sciences]]
-* [[Notes on Biological Sciences and Engineering]]
+* [[Biological Sciences and Engineering]]
 
 ## Biological Engineering/Computation Research Groups
 * [Harvard Molecular Systems Lab](http://yin.hms.harvard.edu/)
