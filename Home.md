@@ -32,7 +32,7 @@
   * [UCD Young Scholors Program](http://ysp.ucdavis.edu/application): 03/17/2016
   * [SIP](http://ucsc-sip.org/program-details/apply-now/): 03/18/16 ~ 04/
 05/16
-
+  * [Clinical Immersion and Mentoring Summer Internship](http://www.mimscience.org/programs/summerinternship/#.VotkBPlsPIV): ??
 
 * **BioStars**: https://www.biostars.org/
 
