@@ -25,7 +25,7 @@
   * [Stanford Gene Camp](http://scgpm.stanford.edu/genecamp2016.html): 02/01/16 ~ 03/04/16
   * [Summer Research Apprentice Program](http://www.uwyo.edu/epscor/fellowships-and-student-programs/srap/index.html): 02/21/2016
   * [U of Iowa Summer Research](http://www2.education.uiowa.edu/belinblank/students/summer/Classes.aspx?P=SSTP): 02/26/2016
-  * [Princeton Research Opportunities](https://www.princeton.edu/research/students/research-opportunities/): ??/??/2016
+  * [Princeton Research Opportunities](https://www.princeton.edu/research/students/research-opportunities/): 02/01/16 ~ 03/15/16
   * [UCSB](http://summer.ucsb.edu/public/category/programStream.do?method=load&selectedProgramAreaId=10251&selectedProgramStreamId=32279&leftNav=true): 03/18/2016(rolling)
   * [UCD Young Scholors Program](http://ysp.ucdavis.edu/application): 03/17/2016
   * [SIP](http://ucsc-sip.org/program-details/apply-now/): 03/18/16 ~ 04/
