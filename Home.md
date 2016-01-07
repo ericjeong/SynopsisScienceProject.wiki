@@ -31,6 +31,7 @@
   * [SIP](http://ucsc-sip.org/program-details/apply-now/): 03/18/16 ~ 04/
 05/16
   * [Clinical Immersion and Mentoring Summer Internship](http://www.mimscience.org/programs/summerinternship/#.VotkBPlsPIV): ??
+  * [Berkeley Summer Research](http://cs.lbl.gov/careers/summer-student-program): ??
 
 * **BioStars**: https://www.biostars.org/
 
