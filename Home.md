@@ -32,6 +32,9 @@
 05/16
   * [Clinical Immersion and Mentoring Summer Internship](http://www.mimscience.org/programs/summerinternship/#.VotkBPlsPIV): ??
   * [Berkeley Summer Research](http://cs.lbl.gov/careers/summer-student-program): ??
+  * [Eugene and Ruth Roberts Summer Student Academy](http://www.cityofhope.org/students-and-youth/summer-student-academy/summer-student-academy-program-overview): ??
+  * [JCVI Internship](http://www.jcvi.org/cms/education/internship-program/): 03/15/2016
+ 
 
 * **BioStars**: https://www.biostars.org/
 
