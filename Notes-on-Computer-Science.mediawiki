@@ -1,0 +1,8 @@
+= Divide and Conquer =
+* Merge sort
+
+= Problems =
+* [http://www.usaco.org/index.php?page=contests USACO Contests]
+
+== Weekly Practice ==
+* 04/03/2016: [http://www.usaco.org/index.php?page=nov12problems Silver#1. Clumsy Cows]
