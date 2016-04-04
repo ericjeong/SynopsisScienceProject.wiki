@@ -8,6 +8,7 @@
 * **[[Notes on Bioinformatics]]**
   * [Notes on Big Data/Cloud Computing](https://github.com/mvcode/doc/wiki/Hadoop)
 * **[[Notes on Bionanotechnology and DNA computing]]**
+* <u>**[[Notes on Computer Science]]**</u>
 
 ## Science Fair and Summer Internship
 * **Science Fairs**
