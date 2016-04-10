@@ -1,3 +1,5 @@
+= Emacs =
+* ^X^F: open file
 = Graphs =
 * A '''graph''' is a set of '''vervices''' connected by '''edges'''.
 ** Example: representing people knowing each other
