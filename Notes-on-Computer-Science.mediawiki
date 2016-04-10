@@ -1,6 +1,9 @@
 = Graphs =
 * A '''graph''' is a set of '''vervices''' connected by '''edges'''.
-
+** Example: representing people knowing each other
+*** vertex: person
+*** edge: given that u and v are vertices (i.e. persons), (u,v) is an edge IF AND ONLY IF u and v know each other
+ 
 = Divide and Conquer =
 * Merge sort
 
